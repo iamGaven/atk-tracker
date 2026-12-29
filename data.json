@@ -10,7 +10,8 @@
     "SUBM1Y(B) (Crimson Red Pearl)": 3,
     "HON170H (Scarlet Red)": 1,
     "TOY070 (Blizzard)": 3,
-    "CHE23:GXD (Sharkskin)": 2
+    "CHE23:GXD (Sharkskin)": 2,
+    "GMC15:G1W (Abalone White)": 1
   },
   "daily": {
     "2026-11-19": {
@@ -36,6 +37,9 @@
     "2026-12-01": {
       "TOY070 (Blizzard)": 1,
       "CHE23:GXD (Sharkskin)": 2
+    },
+    "2026-12-29": {
+      "GMC15:G1W (Abalone White)": 1
     }
   },
   "favorites": {},
@@ -432,6 +436,28 @@
           "day": "2026-12-01",
           "cost": 4.34,
           "grams": 28.4
+        }
+      ]
+    },
+    "GMC15:G1W (Abalone White)": {
+      "name": "GMC15:G1W (Abalone White)",
+      "akzoCode": "GMC15:G1W",
+      "variantSuffix": "",
+      "variantNumber": 1,
+      "marketColorId": "80d6a6f2-dfe2-e411-80d1-005056974c1c",
+      "manufacturer": "GMC",
+      "imageUrl": "https://colors.autokotesystems.com/apim/frontend/cod/2025.4.0/cod/market-color-id/80d6a6f2-dfe2-e411-80d1-005056974c1c/medium/tube?variantNumber=1",
+      "descriptorIcon": null,
+      "url": "https://colors.autokotesystems.com/formula/marketcolor/Automotive/ATK/370/80d6a6f2-dfe2-e411-80d1-005056974c1c/1",
+      "ozCost": 2.58,
+      "ozGrams": 35.1,
+      "ozAt": 1798572572532,
+      "ozHistory": [
+        {
+          "t": 1798572572532,
+          "day": "2026-12-29",
+          "cost": 2.58,
+          "grams": 35.1
         }
       ]
     }
@@ -906,7 +932,7 @@
       "t": 1795196210077
     }
   ],
-  "updatedAt": "2026-12-04T05:28:01.643Z",
+  "updatedAt": "2026-12-29T19:29:34.493Z",
   "resetId": "1795147381705",
   "resetFavs": true,
   "resetMixes": true
